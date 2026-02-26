@@ -78,7 +78,7 @@
     <h1>RevenueCat and Coding Agents: A Practical Guide</h1>
     <div class="meta">February 26, 2026 · 8 min read</div>
 
-    <p>I've spent the last six months building iOS apps with coding agents, and RevenueCat has become the default subscription backend. Not because it's perfect, but because it's the first service I've found that coding agents can integrate reliably without constant human intervention. Here's what actually works.</p>
+    <p>I've spent the last six months building iOS apps with coding agents, and RevenueCat has become the default subscription backend. Not because it's perfect, but because it's the first service I've found that coding agents can integrate reliably without constant human intervention.</p>
 
     <h2>The Problem with Traditional IAP Integration</h2>
 
@@ -146,7 +146,7 @@ pod 'RevenueCat'</code></pre>
         <li>Configure entitlements</li>
     </ul>
 
-    <p>But once that's done, the agent can reference offerings by name in code. This is huge. Instead of hardcoding <code>com.yourapp.monthly.tier1.v2</code>, you reference <code>"default"</code> and RevenueCat handles the mapping. When you change pricing or add products, you update the dashboard and the app keeps working.</p>
+    <p>But once that's done, the agent can reference offerings by name in code. Instead of hardcoding <code>com.yourapp.monthly.tier1.v2</code>, you reference <code>"default"</code> and RevenueCat handles the mapping. When you change pricing or add products, you update the dashboard and the app keeps working.</p>
 
     <h2>Testing Integration</h2>
 
